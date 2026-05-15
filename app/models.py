@@ -1,4 +1,4 @@
-from sqlalchemy import Column, Integer, String, Float, Datetime
+from sqlalchemy import Column, Integer, String, Float, DateTime
 from app.database import Base
 
 class Expense(Base):
@@ -8,4 +8,4 @@ class Expense(Base):
     amount = Column(Float, nullable=False)
     description = Column(String, nullable=False)
     category = Column(String, nullable=False)
-    date = Column(Datetime, nullable=False)
+    date = Column(DateTime, nullable=False)
